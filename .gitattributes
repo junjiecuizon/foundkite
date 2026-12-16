@@ -1,0 +1,5 @@
+* text=auto
+*.cmd text eol=crlf
+*.gd text eol=lf
+*.png binary
+assets/approved-large/** filter=lfs diff=lfs merge=lfs -text
